@@ -1,0 +1,106 @@
+:root {
+  --bg: #f3f6f4;
+  --surface: #ffffff;
+  --surface-glass: rgba(255, 255, 255, 0.82);
+  --surface-elevated: rgba(255, 255, 255, 0.92);
+  --text: #374151;
+  --text-muted: #6b7280;
+  --text-strong: #111827;
+  --border: #d8e1dd;
+  --border-strong: #a8b8b3;
+  --accent: #0a6e77;
+  --accent-strong: #064d54;
+  --copper: #e0673d;
+  --amber: #ffd36f;
+  --danger: #c4482d;
+  --warning: #b36b16;
+  --shadow-sm: 0 10px 24px rgba(17, 24, 39, 0.07);
+  --shadow-lg: 0 20px 50px rgba(17, 24, 39, 0.13);
+  --grid-line: rgba(10, 110, 119, 0.08);
+  --bg-radial-a: rgba(10, 110, 119, 0.08);
+  --bg-radial-b: rgba(224, 103, 61, 0.08);
+  --panel-gradient: linear-gradient(135deg, rgba(255, 255, 255, 0.94), rgba(237, 246, 242, 0.9));
+  --topbar-bg: rgba(243, 246, 244, 0.72);
+  --font: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+
+  color: var(--text);
+  background: var(--bg);
+  font-family: var(--font);
+  font-size: 16px;
+  font-synthesis: none;
+  letter-spacing: 0;
+  line-height: 1.5;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root[data-theme='dark'] {
+  --bg: #071116;
+  --surface: #101b20;
+  --surface-glass: rgba(16, 27, 32, 0.76);
+  --surface-elevated: rgba(20, 34, 40, 0.92);
+  --text: #ced9d7;
+  --text-muted: #8ea09d;
+  --text-strong: #f6fbfa;
+  --border: rgba(177, 198, 192, 0.2);
+  --border-strong: rgba(177, 198, 192, 0.36);
+  --accent: #44c7bd;
+  --accent-strong: #0e8886;
+  --copper: #ff8055;
+  --amber: #ffd36f;
+  --danger: #e15a3b;
+  --warning: #d68a28;
+  --shadow-sm: 0 12px 28px rgba(0, 0, 0, 0.26);
+  --shadow-lg: 0 24px 70px rgba(0, 0, 0, 0.38);
+  --grid-line: rgba(142, 160, 157, 0.07);
+  --bg-radial-a: rgba(68, 199, 189, 0.14);
+  --bg-radial-b: rgba(255, 128, 85, 0.13);
+  --panel-gradient: linear-gradient(135deg, rgba(16, 27, 32, 0.9), rgba(18, 44, 48, 0.72));
+  --topbar-bg: rgba(7, 17, 22, 0.72);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at 12% 8%, var(--bg-radial-a), transparent 30%),
+    radial-gradient(circle at 88% 12%, var(--bg-radial-b), transparent 28%),
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px),
+    var(--bg);
+  background-size:
+    auto,
+    auto,
+    52px 52px,
+    52px 52px,
+    auto;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid rgba(10, 110, 119, 0.22);
+  outline-offset: 2px;
+}
+
+h1,
+h2,
+p {
+  overflow-wrap: anywhere;
+}
+
+#root {
+  min-height: 100svh;
+}

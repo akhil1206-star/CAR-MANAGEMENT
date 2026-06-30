@@ -1,0 +1,5 @@
+
+> carmanagement@0.0.0 api
+> node server/index.js
+
+API running on http://localhost:5000
